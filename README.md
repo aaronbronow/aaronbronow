@@ -11,7 +11,7 @@ Speaker, Software Engineer, and Community Volunteer in Seattle (20+ years in tec
 | **[agent-history](https://github.com/aaronbronow/agent-history)** | Fast Zsh shortcut to resume recent AI coding sessions in the terminal (listed on `awesome-zsh-plugins`) | [Repo](https://github.com/aaronbronow/agent-history) |
 | **[cra-readiness-skill](https://github.com/aaronbronow/cra-readiness-skill)** | Agent skill that grades a GitHub repo's EU Cyber Resilience Act (CRA) readiness (A–D) | [Releases](https://github.com/aaronbronow/cra-readiness-skill/releases) |
 | **[workspace-template](https://github.com/seattlebuilds/workspace-template)** | Multi-repo workspace template with unified `./studio` CLI, fail-closed agent git/gh identity, and `Makefile` contracts | [Use Template](https://github.com/seattlebuilds/workspace-template) |
-| **[antigravity-clipboard-bridge](https://github.com/aaronbronow/antigravity-clipboard-bridge)** | Clipboard sync bridge for AI coding agents across SSH, WSL2, and Docker sandboxes | [Repo](https://github.com/aaronbronow/antigravity-clipboard-bridge) |
+| **[agent-bridge-clipboard](https://github.com/aaronbronow/agent-bridge-clipboard)** | Universal clipboard sync bridge (OSC 52, `$SSH_TTY`, Docker bypass) for AI coding agents across SSH, WSL2, and containers | [Repo](https://github.com/aaronbronow/agent-bridge-clipboard) |
 
 #### Products & Community
 - **[Tuesday.sh](https://tuesday.sh)** — Native iOS (SwiftUI) and Android (Jetpack Compose) apps backed by Ruby on Rails and Home Assistant integration to spot outdated software and known vulnerabilities on home and small-business networks.
